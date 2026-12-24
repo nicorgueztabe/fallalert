@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Created by tunnel.py and server.py
+bin/
+links.txt
+
+# Secrets
+.env
